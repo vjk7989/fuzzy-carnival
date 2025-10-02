@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mountain Survey — 4cm GSD | Case Study | Ether Space Network</title>
+  <meta name="description" content="High-precision LiDAR and photogrammetry survey with 4cm GSD, enabling accurate terrain and volume analysis.">
+
+  <!-- Fonts & Bootstrap -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+
+  <style>
+    :root{--brand:#2B0A57;--muted:#6c757d;--grad:linear-gradient(90deg,#E0439D,#F7941D,#FFD23F)}
+    body{font-family:'Inter',sans-serif;color:#1C1C1C}
+    h1,h2,h3,h4,h5{font-family:'Orbitron',sans-serif}
+    .read-progress{position:fixed;top:0;left:0;width:0;height:3px;background:var(--grad);z-index:1030}
+    .hero-case{position:relative;color:#fff;padding:4rem 0 3rem;overflow:hidden}
+    .hero-case::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 70% -10%,rgba(247,148,29,.25),transparent 70%),#0c0c13}
+    .hero-case .wrap{position:relative;z-index:1}
+    .hero-sub{color:rgba(255,255,255,.75)}
+    .kpi{background:#fff;border-radius:1rem;padding:1.5rem;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.05)}
+    .kpi .val{font-size:1.75rem;font-weight:700;color:var(--brand)}
+    .callout{background:#fff;border-radius:1rem;padding:1.25rem 1.5rem;margin-bottom:1rem;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+    .callout h5{margin-bottom:.75rem}
+    .solution{border-left:5px solid #F7941D}
+    .results{border-left:5px solid #FFD23F}
+    .challenge{border-left:5px solid #E0439D}
+    .timeline{position:relative;padding-left:2rem}
+    .timeline::before{content:"";position:absolute;top:0;bottom:0;left:14px;width:2px;background:rgba(43,10,87,.15)}
+    .timeline-step{position:relative;margin-bottom:2rem}
+    .timeline-dot{position:absolute;left:0;top:.35rem;width:18px;height:18px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px #fff}
+    .timeline-content{margin-left:2rem}
+    .quote-card{background:#fff;border-radius:1rem;padding:1.5rem;box-shadow:0 4px 14px rgba(0,0,0,.06);margin-top:1rem}
+    .checklist .item{display:flex;gap:.6rem;margin-bottom:.6rem}
+    .checklist .tick{width:22px;height:22px;border-radius:50%;background:#2B0A57;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+    .sidebox{background:#fff;border-radius:1rem;padding:1.25rem;box-shadow:0 2px 10px rgba(0,0,0,.04);margin-bottom:1rem}
+    .rel-card{background:#fff;border-radius:.75rem;padding:1rem;box-shadow:0 2px 10px rgba(0,0,0,.05);transition:.2s}
+    .rel-card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+    .sticky-cta{position:sticky;bottom:0;background:var(--grad);color:#fff;padding:.75rem 0;z-index:5}
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<div class="read-progress" id="readProgress"></div>
+<div id="site-header"></div>
+
+<main class="flex-grow-1">
+
+  <header class="hero-case">
+    <div class="container wrap text-center text-lg-start">
+      <small class="hero-sub d-block mb-2">Case Study • Surveying • 10-day operation</small>
+      <h1 class="display-5 fw-bold mb-3">Mountain Survey — <span>4cm GSD</span></h1>
+      <p class="lead hero-sub">High-altitude LiDAR + photogrammetry mapping with <strong class="text-white">±3cm vertical accuracy</strong> over 72km².</p>
+    </div>
+  </header>
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3"><div class="kpi"><div class="val">4cm</div><div class="lab">GSD</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi"><div class="val">±3cm</div><div class="lab">Accuracy</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi"><div class="val">72 km²</div><div class="lab">Area</div></div></div>
+        <div class="col-6 col-md-3"><div class="kpi"><div class="val">10 days</div><div class="lab">Duration</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-8">
+
+          <div class="callout challenge">
+            <h5>Challenge</h5>
+            <p>Steep terrain required dense point clouds for engineering design with minimal time on ground crews.</p>
+          </div>
+
+          <div class="callout solution">
+            <h5>Solution</h5>
+            <ul>
+              <li>LiDAR + RGB hybrid flights with RTK-controlled GCPs.</li>
+              <li>Automated terrain modeling & volume calculations.</li>
+              <li>Daily QC checks with rapid processing pipeline.</li>
+            </ul>
+          </div>
+
+          <div class="callout results">
+            <h5>Results</h5>
+            <p>Achieved <strong>4cm GSD</strong>, <strong>±3cm accuracy</strong>, and engineering-ready DEM/DSM datasets in <strong>10 days</strong>.</p>
+          </div>
+
+          <div class="mb-4">
+            <h5 class="mb-3">Rollout Timeline</h5>
+            <div class="timeline">
+              <div class="timeline-step"><div class="timeline-dot"></div><div class="timeline-content"><h6>Day 1–2</h6><small>Recon, GCP setup, safety checks</small></div></div>
+              <div class="timeline-step"><div class="timeline-dot"></div><div class="timeline-content"><h6>Day 3–7</h6><small>LiDAR + RGB flights, nightly QC</small></div></div>
+              <div class="timeline-step"><div class="timeline-dot"></div><div class="timeline-content"><h6>Day 8–9</h6><small>Processing & QA validation</small></div></div>
+              <div class="timeline-step"><div class="timeline-dot"></div><div class="timeline-content"><h6>Day 10</h6><small>Final deliverables & training handoff</small></div></div>
+            </div>
+          </div>
+
+          <div class="quote-card"><p>“The dataset eliminated weeks of manual survey.”</p><footer>— Survey Lead</footer></div>
+
+          <div class="d-flex justify-content-between mt-4">
+            <a href="/case-studies/precision-spraying.html" class="btn btn-outline-dark">&larr; Prev</a>
+            <a href="/case-studies/fleet-uptime.html" class="btn btn-outline-dark">Next &rarr;</a>
+          </div>
+        </div>
+
+        <aside class="col-lg-4">
+          <div class="sidebox"><h6>Engagement Snapshot</h6><ul class="small mb-0"><li>Area: 72 km²</li><li>Altitude: 2,500m+</li><li>Team: 4 pilots, 2 surveyors</li><li>Equipment: ESN LiDAR Pro</li></ul></div>
+          <div class="sidebox"><h6>Success Criteria</h6><ul class="small mb-0"><li>≤5cm vertical RMSE</li><li>Coverage within 10 days</li><li>Full orthomosaic & DEM delivery</li></ul></div>
+          <div class="d-grid gap-2"><a href="/contact.html" class="btn btn-brand">Talk to ESN</a></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light">
+    <div class="container"><h3 class="text-center mb-4">Related Case Studies</h3>
+      <div class="row g-3">
+        <div class="col-md-4"><a href="/case-studies/precision-spraying.html" class="text-decoration-none"><div class="rel-card"><small class="text-muted">Agriculture</small><div class="fw-semibold">Precision Spraying at Scale</div></div></a></div>
+        <div class="col-md-4"><a href="/case-studies/nationwide-fleet-ops.html" class="text-decoration-none"><div class="rel-card"><small class="text-muted">Fleet Ops</small><div class="fw-semibold">Nationwide Fleet — 98% Uptime</div></div></a></div>
+        <div class="col-md-4"><a href="/case-studies/custom-mining-payload.html" class="text-decoration-none"><div class="rel-card"><small class="text-muted">R&D</small><div class="fw-semibold">Custom Payload for Mining</div></div></a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sticky-cta"><div class="container d-flex justify-content-between"><span>Need accurate terrain data?</span><a href="/contact.html" class="btn btn-light btn-sm">Book a Survey</a></div></div>
+</main>
+
+<div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/include-header.js"></script>
+<script src="/assets/js/include-footer.js"></script>
+<script>const bar=document.getElementById('readProgress');document.addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100+"%"});</script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — ESN</title>
+  <meta name="description" content="Contact Ether Space Network for demos, support, and partnerships. Schedule via call or email—no forms.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <style>
+    /* ===== Design System (light + dark) ===== */
+    :root{
+      --brand:#2f67ff;
+      --ink:#0f172a;
+      --muted:#64748b;
+      --ring:#e6e9f5;
+      --soft:#f6f8ff;
+      --bg:#ffffff;
+      --card:#ffffff;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --brand:#6b8cff;
+        --ink:#e6e9f5;
+        --muted:#a3b0c8;
+        --ring:#1f2a48;
+        --soft:#0f1528;
+        --bg:#0b1020;
+        --card:#0f1528;
+      }
+    }
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);}
+    .btn-brand{background:var(--brand);color:#fff;border:0;}
+    .btn-brand:hover{opacity:.95;color:#fff;}
+    .btn-ghost{border:1px solid var(--ring);background:transparent;color:var(--ink);}
+    .btn-ghost:hover{background:rgba(47,103,255,.06);}
+    .hero{
+      background:
+        radial-gradient(1000px 400px at 0% -10%, #eaf0ff 0%, transparent 60%),
+        radial-gradient(800px 300px at 120% 0%, #f3f6ff 0%, transparent 60%),
+        linear-gradient(180deg,#ffffff 0%, #fafcff 100%);
+    }
+    @media (prefers-color-scheme: dark){
+      .hero{
+        background:
+          radial-gradient(900px 400px at 0% -10%, #0f1a36 0%, transparent 60%),
+          radial-gradient(700px 300px at 120% 0%, #0d1731 0%, transparent 60%),
+          linear-gradient(180deg,#0b1020 0%, #0c1224 100%);
+      }
+    }
+    .subtle{color:var(--muted);}
+    .badge-soft{background:var(--soft);border:1px solid var(--ring);color:#233b85;}
+    .card-soft{background:var(--card);border:1px solid var(--ring);border-radius:1rem;box-shadow:0 10px 30px rgba(2,6,23,.06);}
+    .icon-48{width:48px;height:48px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:var(--soft);border:1px solid var(--ring);}
+    .list-check{list-style:none;padding-left:0;margin:0;}
+    .list-check li{position:relative;padding-left:1.9rem;margin:.5rem 0;color:var(--muted);}
+    .list-check li:before{
+      content:"";position:absolute;left:0;top:.2rem;width:22px;height:22px;border-radius:6px;background:var(--soft);border:1px solid var(--ring);
+      background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="%232f67ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>');
+      background-repeat:no-repeat;background-position:center;
+    }
+    .divider{height:1px;background:var(--ring);}
+    .ratio-cover img{object-fit:cover;}
+    .shadow-soft{box-shadow:0 10px 30px rgba(15,23,42,.08);}
+    a{color:inherit}
+    a:hover{text-decoration:underline}
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Header include (unchanged) -->
+  <div id="site-header"></div>
+
+  <main class="flex-grow-1">
+    <!-- ===== Hero ===== -->
+    <section class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="badge badge-soft rounded-pill px-3 py-2 mb-3">No forms • Quick scheduling</span>
+            <h1 class="display-6 fw-bold mb-3">Contact ESN</h1>
+            <p class="lead subtle mb-4">Schedule a demo or talk to our team—pick call or email, whichever is fastest for you.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-brand btn-lg" href="tel:+910000000000" aria-label="Call ESN">📞 Call to Schedule</a>
+              <a class="btn btn-ghost btn-lg"
+                 href="mailto:hello@esn.ai?subject=Demo%20Request%20%E2%80%94%20ESN&body=Hi%20ESN%20Team%2C%0A%0AWe'd%20like%20to%20schedule%20a%20demo.%20Details%3A%0A%E2%80%A2%20Company%3A%0A%E2%80%A2%20Use%20case%20(Agriculture%2FSurveying%2FFleet%2FR%26D)%3A%0A%E2%80%A2%20Location%3A%0A%E2%80%A2%20Preferred%20date%20%26%20time%20(IST)%3A%0A%E2%80%A2%20Phone%3A%0A%0AThanks%2C%0A">
+                 ✉️ Email to Schedule</a>
+            </div>
+            <div class="d-flex flex-wrap gap-4 subtle mt-4">
+              <div><strong>Sales</strong>: <a href="tel:+910000000000">+91-00000-00000</a></div>
+              <div><strong>Email</strong>: <a href="mailto:hello@esn.ai">hello@esn.ai</a></div>
+              <div><strong>Support</strong>: <a href="mailto:support@esn.ai">support@esn.ai</a></div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card-soft p-3">
+              <div class="ratio ratio-16x9 ratio-cover rounded-3 overflow-hidden shadow-soft">
+                <img src="/assets/Contact page.png" alt="ESN drones operating at sunrise">
+              </div>
+              <p class="subtle small mb-0 mt-3">Prefer WhatsApp? <a href="https://wa.me/910000000000" target="_blank" rel="noopener">Message us</a> and we’ll confirm a slot.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Options ===== -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Sales -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card-soft h-100 p-4">
+              <div class="d-flex align-items-center mb-3">
+                <span class="icon-48 me-2">📞</span>
+                <h5 class="mb-0">Talk to Sales</h5>
+              </div>
+              <p class="subtle mb-3">For demos, pricing, and pilot projects.</p>
+              <p class="mb-1"><strong>Phone:</strong> <a href="tel:+910000000000">+91-00000-00000</a></p>
+              <p class="mb-4"><strong>Email:</strong> <a href="mailto:hello@esn.ai">hello@esn.ai</a></p>
+              <div class="d-flex gap-2">
+                <a class="btn btn-brand" href="tel:+910000000000">Call Now</a>
+                <a class="btn btn-ghost"
+                   href="mailto:hello@esn.ai?subject=Demo%20Request%20%E2%80%94%20ESN">Email Us</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Support -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card-soft h-100 p-4">
+              <div class="d-flex align-items-center mb-3">
+                <span class="icon-48 me-2">🛠️</span>
+                <h5 class="mb-0">Customer Support</h5>
+              </div>
+              <p class="subtle mb-3">Existing customers: operations, maintenance, or training.</p>
+              <p class="mb-1"><strong>Email:</strong> <a href="mailto:support@esn.ai">support@esn.ai</a></p>
+              <p class="subtle small mb-0">Hours: Mon–Sat, 9:30–18:00 IST</p>
+            </div>
+          </div>
+
+          <!-- Partnerships -->
+          <div class="col-lg-4">
+            <div class="card-soft h-100 p-4">
+              <div class="d-flex align-items-center mb-3">
+                <span class="icon-48 me-2">🤝</span>
+                <h5 class="mb-0">Partnerships</h5>
+              </div>
+              <p class="subtle mb-3">PACS, FPOs, integrators, and distributors.</p>
+              <p class="mb-1"><strong>Email:</strong> <a href="mailto:partners@esn.ai">partners@esn.ai</a></p>
+              <p class="subtle small mb-0">We’ll set up a discovery call at your convenience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== What to include in your email ===== -->
+    <section class="py-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="card-soft p-4">
+              <h5 class="mb-2">Scheduling a Demo via Email</h5>
+              <p class="subtle mb-3">Add these to help us tailor the session:</p>
+              <ul class="list-check">
+                <li>Company / Organization name</li>
+                <li>Primary use case (Agriculture, Surveying &amp; LIDAR, Fleet, R&amp;D)</li>
+                <li>Location and hectares/site size (if applicable)</li>
+                <li>Preferred date &amp; time (IST)</li>
+                <li>Any specific questions or required integrations</li>
+              </ul>
+              <a class="btn btn-ghost mt-3"
+                 href="mailto:hello@esn.ai?subject=Demo%20Request%20%E2%80%94%20ESN&body=Hi%20ESN%20Team%2C%0A%0AWe'd%20like%20to%20schedule%20a%20demo.%20Details%3A%0A%E2%80%A2%20Company%3A%0A%E2%80%A2%20Use%20case%3A%0A%E2%80%A2%20Location%3A%0A%E2%80%A2%20Preferred%20date%20%26%20time%20(IST)%3A%0A%E2%80%A2%20Questions%3A%0A%0AThanks%2C%0A">
+                Compose Email
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card-soft p-4 h-100">
+              <h5 class="mb-3">FAQs</h5>
+              <div class="accordion" id="faq">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="q1">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="false" aria-controls="a1">
+                      How soon can we schedule a demo?
+                    </button>
+                  </h2>
+                  <div id="a1" class="accordion-collapse collapse" aria-labelledby="q1" data-bs-parent="#faq">
+                    <div class="accordion-body subtle">
+                      Most demos can be scheduled within 2–5 business days depending on location and scope.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="q2">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="false" aria-controls="a2">
+                      Do you provide on-site demos?
+                    </button>
+                  </h2>
+                  <div id="a2" class="accordion-collapse collapse" aria-labelledby="q2" data-bs-parent="#faq">
+                    <div class="accordion-body subtle">
+                      Yes—virtual or on-site depending on your region, weather, and flight permissions.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="q3">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="false" aria-controls="a3">
+                      What info do you need before the call?
+                    </button>
+                  </h2>
+                  <div id="a3" class="accordion-collapse collapse" aria-labelledby="q3" data-bs-parent="#faq">
+                    <div class="accordion-body subtle">
+                      Your use case, site size, location, and any compliance requirements help us prepare a useful demo.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="divider my-3"></div>
+              <p class="subtle small mb-1">Business hours: Mon–Sat, 9:30–18:00 IST</p>
+              <p class="subtle small mb-0">Registered office: Hyderabad, Telangana, India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="py-5">
+      <div class="container">
+        <div class="card-soft p-4 p-lg-5">
+          <div class="row align-items-center g-3">
+            <div class="col-lg-8">
+              <h3 class="mb-2">Ready to see ESN in action?</h3>
+              <p class="subtle mb-0">Call or email now—our team will confirm a time that works for you.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a class="btn btn-brand btn-lg me-2" href="tel:+910000000000">📞 Call Now</a>
+              <a class="btn btn-ghost btn-lg" href="mailto:hello@esn.ai?subject=Demo%20Request%20%E2%80%94%20ESN">✉️ Email Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer include (unchanged) -->
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/include-header.js"></script>
+  <script src="/assets/js/include-footer.js"></script>
+  <script src="/assets/js/main.js"></script>
+
+  <!-- Structured data for richer search results -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Ether Space Network",
+    "url":"https://www.etherspacenetwork.com",
+    "contactPoint":[
+      {"@type":"ContactPoint","telephone":"+91-00000-00000","contactType":"sales","areaServed":"IN","availableLanguage":["en","hi"]},
+      {"@type":"ContactPoint","email":"support@esn.ai","contactType":"customer support","areaServed":"IN","availableLanguage":["en","hi"]}
+    ]
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources — ESN</title>
+  <meta name="description" content="Blog, whitepapers, and videos from ESN on drones, AI, surveying, and fleet operations.">
+
+  <!-- Fonts & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#2B0A57; --ink:#1C1C1C; --muted:#6c757d;
+      --grad:linear-gradient(90deg,#E0439D,#F7941D,#FFD23F);
+      --ring:#E5E8E8; --card:#fff;
+    }
+    body{font-family:'Inter',sans-serif;color:var(--ink)}
+    h1,h2,h3,h4,h5{font-family:'Orbitron',sans-serif}
+
+    /* Hero */
+    .hero-veil{
+      background:
+        radial-gradient(1200px 520px at 10% -10%,rgba(224,67,157,.28),transparent 60%),
+        radial-gradient(1200px 520px at 90% -20%,rgba(247,148,29,.22),transparent 65%),
+        #0c0c13;
+      color:#fff;position:relative;padding:5rem 0;text-align:center
+    }
+    .hero-veil .lead{color:rgba(255,255,255,.82)}
+
+    /* Pills */
+    .nav-pills .nav-link{
+      border-radius:999px;font-weight:600;padding:.5rem 1.15rem;color:#333;border:1px solid rgba(0,0,0,.15);background:#fff
+    }
+    .nav-pills .nav-link.active{
+      background:var(--grad);color:#fff;border-color:transparent
+    }
+    .nav-pills .nav-link:focus-visible{outline:3px solid #F7941D;outline-offset:2px}
+
+    /* Cards (image-free) */
+    .res-card{
+      background:var(--card);border-radius:1rem;box-shadow:0 6px 20px rgba(0,0,0,.06);
+      transition:transform .25s, box-shadow .25s; height:100%; overflow:hidden; text-align:left
+    }
+    .res-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.12)}
+    @media (prefers-reduced-motion: reduce){
+      .res-card, .res-card:hover{transform:none;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+    }
+    .res-card .card-body{padding:1.2rem 1.25rem 1.15rem}
+    .res-card h5{color:var(--brand);margin-bottom:.4rem}
+    .res-meta{color:var(--muted);font-size:.85rem}
+    .arrow-link{color:#E0439D;font-weight:600;text-decoration:none}
+    .arrow-link:hover{text-decoration:underline}
+
+    /* Medallion icons */
+    .medallion{
+      display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;
+      position:relative;background:#fff;margin:1.1rem auto 0
+    }
+    .medallion::before{
+      content:"";position:absolute;inset:-2px;border-radius:inherit;background:var(--grad);
+      z-index:0;filter:blur(.5px)
+    }
+    .medallion > span{
+      position:relative;z-index:1;display:grid;place-items:center;width:100%;height:100%;
+      border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1px var(--ring)
+    }
+    .icon{width:28px;height:28px}
+
+    /* Lists (whitepapers/videos) */
+    .list-card{border:none;border-radius:.9rem;margin-bottom:.6rem;box-shadow:0 2px 10px rgba(0,0,0,.05);padding:.9rem 1rem}
+    .list-card:hover{background:#fafafa}
+    .badge-file{border-radius:999px}
+
+    /* Video */
+    .video-frame{border-radius:1rem;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <!-- Shared Header -->
+  <div id="site-header"></div>
+
+  <main class="flex-grow-1">
+
+    <!-- HERO -->
+    <section class="hero-veil">
+      <div class="container position-relative" style="z-index:1">
+        <h1 class="display-5 fw-bold mb-2">Resources</h1>
+        <p class="lead mb-0">Learn from our blogs, whitepapers, and demo videos.</p>
+      </div>
+    </section>
+
+    <!-- NAV PILLS -->
+    <section class="py-4 bg-light" aria-label="Resource categories">
+      <div class="container">
+        <ul class="nav nav-pills justify-content-center gap-2" id="resTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="tab-blog" data-bs-toggle="tab" data-bs-target="#panel-blog" type="button" role="tab" aria-controls="panel-blog" aria-selected="true">Blog</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-whitepapers" data-bs-toggle="tab" data-bs-target="#panel-whitepapers" type="button" role="tab" aria-controls="panel-whitepapers" aria-selected="false">Whitepapers</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-videos" data-bs-toggle="tab" data-bs-target="#panel-videos" type="button" role="tab" aria-controls="panel-videos" aria-selected="false">Videos</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="section">
+      <div class="container">
+        <div class="tab-content" id="resTabContent">
+
+          <!-- BLOG -->
+          <div class="tab-pane fade show active" id="panel-blog" role="tabpanel" aria-labelledby="tab-blog" tabindex="0">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <a href="/resources/blog/intro-to-precision-ag.html" class="text-decoration-none">
+                  <div class="res-card h-100">
+                    <div class="medallion" aria-hidden="true"><span>
+                      <!-- seed icon -->
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <defs><linearGradient id="grad-blog1" x1="0" x2="1"><stop stop-color="#E0439D"/><stop offset="1" stop-color="#FFD23F"/></linearGradient></defs>
+                        <path d="M12 3c4 0 7 3 7 7 0 5-4 9-7 11-3-2-7-6-7-11 0-4 3-7 7-7z" fill="url(#grad-blog1)"/>
+                      </svg>
+                    </span></div>
+                    <div class="card-body">
+                      <h5>Intro to Precision Ag</h5>
+                      <p class="res-meta">Basics & benefits of precision agriculture.</p>
+                      <span class="arrow-link">Read More →</span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-md-4">
+                <a href="/resources/blog/surveying-lidar.html" class="text-decoration-none">
+                  <div class="res-card h-100">
+                    <div class="medallion" aria-hidden="true"><span>
+                      <!-- grid icon -->
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <defs><linearGradient id="grad-blog2" x1="0" x2="1"><stop stop-color="#E0439D"/><stop offset="1" stop-color="#FFD23F"/></linearGradient></defs>
+                        <path d="M3 3h18v4H3zM3 10h18v4H3zM3 17h18v4H3z" fill="url(#grad-blog2)"/>
+                      </svg>
+                    </span></div>
+                    <div class="card-body">
+                      <h5>Surveying with LiDAR</h5>
+                      <p class="res-meta">Accuracy, workflows, and applications.</p>
+                      <span class="arrow-link">Read More →</span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-md-4">
+                <a href="/resources/blog/fleet-safety.html" class="text-decoration-none">
+                  <div class="res-card h-100">
+                    <div class="medallion" aria-hidden="true"><span>
+                      <!-- tiles icon -->
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <defs><linearGradient id="grad-blog3" x1="0" x2="1"><stop stop-color="#E0439D"/><stop offset="1" stop-color="#FFD23F"/></linearGradient></defs>
+                        <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="url(#grad-blog3)"/>
+                      </svg>
+                    </span></div>
+                    <div class="card-body">
+                      <h5>Fleet Safety Playbook</h5>
+                      <p class="res-meta">Standard ops and scaling safely.</p>
+                      <span class="arrow-link">Read More →</span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- WHITEPAPERS -->
+          <div class="tab-pane fade" id="panel-whitepapers" role="tabpanel" aria-labelledby="tab-whitepapers" tabindex="0">
+            <div class="list-group">
+              <a class="list-card list-group-item d-flex justify-content-between align-items-center text-decoration-none" href="/whitepapers/esn-agri-playbook.pdf" download>
+                <span>
+                  <strong>Agriculture Drone Playbook</strong><br>
+                  <small class="text-muted">Strategies for agri-drone adoption • v1.0</small>
+                </span>
+                <span class="badge text-bg-dark badge-file">PDF</span>
+              </a>
+
+              <!-- Example additional whitepaper (optional) -->
+              <!--
+              <a class="list-card list-group-item d-flex justify-content-between align-items-center text-decoration-none" href="/whitepapers/lidar-mapping-handbook.pdf" download>
+                <span>
+                  <strong>LiDAR Mapping Handbook</strong><br>
+                  <small class="text-muted">Accuracy, calibration & QA workflows</small>
+                </span>
+                <span class="badge text-bg-dark badge-file">PDF</span>
+              </a>
+              -->
+            </div>
+          </div>
+
+          <!-- VIDEOS -->
+          <div class="tab-pane fade" id="panel-videos" role="tabpanel" aria-labelledby="tab-videos" tabindex="0">
+            <div class="video-frame ratio ratio-16x9">
+              <iframe loading="lazy" src="https://www.youtube.com/embed/VIDEOID" title="ESN Demo Video" allowfullscreen></iframe>
+            </div>
+            <!-- Optional playlist style list -->
+            <!--
+            <ul class="list-unstyled mt-3">
+              <li class="list-card d-flex justify-content-between align-items-center">
+                <span><strong>Autonomous Spraying Demo</strong><br><small class="text-muted">Runtime 2:41</small></span>
+                <a class="btn btn-outline-dark btn-sm" href="https://www.youtube.com/watch?v=..." target="_blank" rel="noopener">Watch</a>
+              </li>
+            </ul>
+            -->
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/include-header.js"></script>
+  <script src="/assets/js/include-footer.js"></script>
+  <script>
+    // Deep-linkable tabs: /resources#whitepapers or #videos
+    (function(){
+      const map = {
+        '#blog':'#tab-blog',
+        '#whitepapers':'#tab-whitepapers',
+        '#videos':'#tab-videos'
+      };
+      function activateFromHash(){
+        const h = (location.hash || '#blog').toLowerCase();
+        const btn = document.querySelector(map[h] || '#tab-blog');
+        if(btn){ new bootstrap.Tab(btn).show(); }
+      }
+      window.addEventListener('hashchange', activateFromHash);
+      activateFromHash();
+
+      // When user switches tab, update hash (so back/forward works)
+      document.querySelectorAll('[data-bs-toggle="tab"]').forEach(el=>{
+        el.addEventListener('shown.bs.tab', e=>{
+          const id = e.target.getAttribute('data-bs-target');
+          const hash = id === '#panel-blog' ? '#blog'
+                      : id === '#panel-whitepapers' ? '#whitepapers'
+                      : '#videos';
+          if(history.replaceState){ history.replaceState(null,'',hash); }
+          else { location.hash = hash; }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

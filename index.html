@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ether Space Network — Autonomous Aerial Solutions</title>
+  <meta name="description" content="Reliable drone solutions for agriculture, surveying, fleet ops, and custom R&D — built for measurable ROI.">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+
+  <!-- OG -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ether Space Network">
+  <meta property="og:description" content="Autonomous aerial solutions for the real world.">
+  <meta property="og:image" content="/assets/img/og-esn.jpg">
+
+  <!-- Fonts & CSS -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+
+  <!-- Performance: preload hero -->
+  <link rel="preload" as="image" href="/assets/img/hero-esn.webp">
+  <style>
+    /* ==== Core Services cards ==== */
+    .svc-card { background:#fff; border:1px solid rgba(43,10,87,.10); border-radius:1rem; height:100%; transition:.25s; display:flex; flex-direction:column; }
+    .svc-card:hover { transform:translateY(-6px); box-shadow:0 16px 36px rgba(0,0,0,.10); border-color:rgba(43,10,87,.18); }
+    .svc-head { padding:1rem 1rem .75rem; border-bottom:1px solid rgba(43,10,87,.08); display:flex; align-items:center; gap:.75rem; }
+    .svc-body { padding:1rem 1.25rem 1.25rem; }
+    .svc-list { margin:0; padding-left:1.15rem; }
+    .svc-list li { margin:.35rem 0; }
+    .svc-list li::marker { color:#E0439D; }
+    .svc-cta { margin-top:auto; padding:0 1.25rem 1.25rem; }
+    .icon-ring{ width:48px;height:48px;border-radius:999px;display:grid;place-items:center;background:radial-gradient(closest-side,rgba(224,67,157,.18),rgba(247,148,29,.12),transparent);border:1px solid rgba(224,67,157,.35) }
+
+    /* ==== How We Work timeline ==== */
+    .steps{ position:relative; }
+    .steps::before{ content:""; position:absolute; left:22px; top:0; bottom:0; width:2px; background:linear-gradient(#E0439D,#F7941D,#FFD23F); }
+    .step{ position:relative; padding-left:64px; padding-bottom:1.25rem; }
+    .step:last-child{ padding-bottom:0; }
+    .badge-step{ position:absolute; left:0; top:0; width:44px; height:44px; border-radius:999px; display:grid; place-items:center; font-weight:700; color:#fff; background:linear-gradient(90deg,#E0439D,#F7941D,#FFD23F); }
+    .step h6{ margin:0 0 .25rem; }
+    .step p{ margin:0; color:#6c757d; }
+    @media (min-width:992px){
+      .steps-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1.25rem 2rem; }
+      .steps::before{ left:calc(50% - 1px); display:none; }
+      .step{ padding-left:0; padding-top:0; }
+      .badge-step{ position:static; margin-bottom:.5rem; }
+    }
+    .hover-bright:hover{ color:#fff !important; }
+  </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Shared Header -->
+  <div id="site-header"></div>
+
+  <main id="main" class="flex-grow-1">
+
+    <!-- HERO -->
+    <section class="hero-wrap position-relative text-white overflow-hidden">
+      <div class="hero-stars position-absolute top-0 start-0 w-100 h-100" aria-hidden="true"></div>
+      <div class="hero-ring position-absolute rounded-circle" aria-hidden="true"></div>
+
+      <div class="container position-relative py-5 py-lg-6" style="z-index:1;">
+        <div class="row align-items-center g-4 py-lg-4">
+          <div class="col-lg-6">
+            <div class="glass p-4 p-md-5 rounded-4 shadow-lg">
+              <h1 class="display-5 fw-bold mb-3">
+                Autonomous Aerial <span class="text-gradient glow">Solutions</span> that Ship
+              </h1>
+              <p class="lead mb-4">From precision agriculture to large-scale surveying, ESN builds reliable drones and software that deliver real-world ROI.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="/contact.html" class="btn btn-brand btn-lg shadow-sm">Get a Demo</a>
+                <a href="#services" class="btn btn-ghost btn-lg">Explore Core Services</a>
+              </div>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <span class="pill"><span class="dot"></span> ISO-ready docs</span>
+                <span class="pill"><span class="dot"></span> Pilot training</span>
+                <span class="pill"><span class="dot"></span> Fleet support</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-media rounded-4 overflow-hidden">
+              <picture>
+                <source srcset="/assets/img/hero-esn.webp" type="image">
+                <img
+                  src="/assets/hero.png"
+                  class="img-fluid"
+                  alt="ESN drone over fields at golden hour"
+                  width="1600" height="1066"
+                  loading="eager" decoding="async">
+              </picture>
+            </div>
+          </div>
+        </div>
+
+        <!-- scroll cue -->
+        <div class="text-center mt-4">
+          <a href="#services" class="text-decoration-none small text-white-50 hover-bright" aria-label="Scroll to core services">Scroll ↓</a>
+        </div>
+      </div>
+
+      <div class="position-absolute bottom-0 start-0 w-100" style="height:80px;background:linear-gradient(to bottom,rgba(12,12,19,0),#fff 80%);" aria-hidden="true"></div>
+    </section>
+
+    <!-- CORE SERVICES (replaces Solutions) -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="mb-2">Core Services</h2>
+          <p class="text-muted mb-0">Built for fast deployment, measurable ROI, and scale.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- 1) Agricultural Drone Solutions -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="svc-card">
+              <div class="svc-head">
+                <span class="icon-ring" aria-hidden="true">
+                  <!-- leaf icon -->
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <path d="M20 4C14 4 6 7 6 14a7 7 0 0 0 7 7c7 0 10-8 10-14 0-1.1-.9-3-3-3Z" stroke="#2B0A57" stroke-width="1.6"/>
+                    <path d="M8 16c4-2 6-4 8-8" stroke="#E0439D" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <h5 class="mb-0 text-dark">Agricultural Drone Solutions</h5>
+              </div>
+              <div class="svc-body">
+                <ul class="svc-list text-muted">
+                  <li>Precision spraying (fertilizers, pesticides, nano fertilizers) to reduce waste & improve absorption.</li>
+                  <li>AI-powered crop health monitoring for early disease detection & precision farming.</li>
+                  <li>Drone-assisted seeding & irrigation to cut manual labor and boost efficiency.</li>
+                  <li>Agricultural mapping & land surveys for soil health, terrain, and yield analysis.</li>
+                </ul>
+              </div>
+              <div class="svc-cta">
+                <a class="btn btn-outline-dark btn-sm" href="/solutions/agriculture.html">Learn more</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2) Drone Surveying, Mapping & LIDAR -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="svc-card">
+              <div class="svc-head">
+                <span class="icon-ring" aria-hidden="true">
+                  <!-- lidar icon -->
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="7.5" stroke="#2B0A57" stroke-width="1.6"/>
+                    <path d="M4 12h16M12 4v16" stroke="#F7941D" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <h5 class="mb-0 text-dark">Drone Surveying, Mapping &amp; LIDAR</h5>
+              </div>
+              <div class="svc-body">
+                <ul class="svc-list text-muted">
+                  <li>High-precision aerial mapping for planning, topography, and GIS applications.</li>
+                  <li>LIDAR for accurate 3D terrain modeling and elevation mapping.</li>
+                  <li>Infrastructure & industrial site surveys for construction and environmental monitoring.</li>
+                </ul>
+              </div>
+              <div class="svc-cta">
+                <a class="btn btn-outline-dark btn-sm" href="/solutions/surveying.html">Learn more</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3) Drone Fleet Management & Leasing -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="svc-card">
+              <div class="svc-head">
+                <span class="icon-ring" aria-hidden="true">
+                  <!-- fleet icon -->
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <rect x="3.5" y="7" width="17" height="10" rx="2" stroke="#2B0A57" stroke-width="1.6"/>
+                    <path d="M8 17v1.5M16 17v1.5" stroke="#E0439D" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <h5 class="mb-0 text-dark">Drone Fleet Management &amp; Leasing</h5>
+              </div>
+              <div class="svc-body">
+                <ul class="svc-list text-muted">
+                  <li>Leasing programs for businesses, PACS, and FPOs to ease adoption.</li>
+                  <li>Full-service fleet management: maintenance, software upgrades, batteries.</li>
+                  <li>AI-driven autonomous routing for logistics, security, and agriculture.</li>
+                </ul>
+              </div>
+              <div class="svc-cta">
+                <a class="btn btn-outline-dark btn-sm" href="/solutions/fleet.html">Learn more</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4) Custom Drone Solutions & R&D -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="svc-card">
+              <div class="svc-head">
+                <span class="icon-ring" aria-hidden="true">
+                  <!-- lab icon -->
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 3v5l-5 9a2 2 0 0 0 1.75 3h12.5A2 2 0 0 0 21 17l-5-9V3" stroke="#2B0A57" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M9 8h6" stroke="#FFD23F" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <h5 class="mb-0 text-dark">Custom Drone Solutions &amp; R&amp;D</h5>
+              </div>
+              <div class="svc-body">
+                <ul class="svc-list text-muted">
+                  <li>Industry-specific apps for waste management, mining, construction, energy.</li>
+                  <li>Next-gen R&amp;D: autonomous flight systems and AI analytics.</li>
+                  <li>Custom payloads & sensor integrations for specialized needs.</li>
+                </ul>
+              </div>
+              <div class="svc-cta">
+                <a class="btn btn-outline-dark btn-sm" href="/solutions/custom-rnd.html">Learn more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View all services button -->
+        <div class="text-center mt-4">
+          <a href="/solutions/index.html" class="btn btn-outline-dark px-4" aria-label="View all services on the services page">View all services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="section bg-light" aria-label="Key metrics">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="glass metric p-4 rounded-4">
+              <div class="display-5 fw-bold counter" data-target="120">0</div>
+              <div class="text-muted">Deployments</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="glass metric p-4 rounded-4">
+              <div class="display-5 fw-bold counter" data-target="25000">0</div>
+              <div class="text-muted">Ha Sprayed</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="glass metric p-4 rounded-4">
+              <div class="display-5 fw-bold counter" data-target="98">0</div>
+              <div class="text-muted">% Uptime</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="glass metric p-4 rounded-4">
+              <div class="display-5 fw-bold counter" data-target="14">0</div>
+              <div class="text-muted">Industries</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- HOW WE WORK + FEATURED CASE STUDY -->
+<section class="section">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+      <!-- HOW WE WORK (left) — unchanged from your latest -->
+      <div class="col-lg-6">
+        <div class="p-4 p-md-5 rounded-4 border h-100">
+          <h3 class="mb-3">How We Work</h3>
+
+          <div class="steps">
+            <div class="step">
+              <div class="badge-step">01</div>
+              <h6>Consultation &amp; Needs Assessment</h6>
+              <p>We analyze your agriculture and logistics requirements to recommend the best-fit drone solutions tailored to your goals.</p>
+            </div>
+            <div class="step">
+              <div class="badge-step">02</div>
+              <h6>Custom Drone Deployment &amp; Strategy</h6>
+              <p>From precision spraying and crop health to supply chain automation, we design a deployment plan for maximum ROI.</p>
+            </div>
+            <div class="step">
+              <div class="badge-step">03</div>
+              <h6>Execution &amp; Performance Optimization</h6>
+              <p>Our end-to-end operations and logistics integration ensure seamless execution with minimal downtime.</p>
+            </div>
+            <div class="step">
+              <div class="badge-step">04</div>
+              <h6>Continuous Support &amp; Expansion</h6>
+              <p>Real-time tracking, pilot training, and AI analytics to enhance efficiency and long-term profitability.</p>
+            </div>
+            <div class="step">
+              <div class="badge-step">05</div>
+              <h6>Scaling &amp; Long-Term Partnership</h6>
+              <p>We scale fleets and adapt solutions as your needs evolve—driving sustained success and efficiency.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- FEATURED CASE STUDY (right) — improved -->
+      <div class="col-lg-6">
+        <article class="case-card rounded-4 border h-100 d-flex flex-column overflow-hidden">
+          <!-- header image -->
+          <div class="case-media position-relative">
+            <picture>
+              <source srcset="/assets/img/case-agri.webp" type="image">
+              <img src="/assets/index feedback.png" class="w-100 h-100 object-cover" alt="Autonomous spraying over crop fields" loading="lazy" width="1200" height="700">
+            </picture>
+            <span class="case-chip">Agriculture</span>
+          </div>
+
+          <!-- body -->
+          <div class="p-4 p-md-5 d-flex flex-column gap-3 flex-grow-1">
+            <div class="d-flex align-items-center gap-3">
+              <img src="/assets/img/logos/farmco.svg" alt="" width="28" height="28" onerror="this.style.display='none'">
+              <h5 class="mb-0">FarmCo — Precision Spraying Program</h5>
+            </div>
+
+            <p class="text-muted mb-0">
+              Rolling out ESN spraying drones across 2,000+ acres delivered measurable savings and faster turnaround—without sacrificing coverage quality.
+            </p>
+
+            <!-- KPIs -->
+            <div class="row g-2 g-md-3">
+              <div class="col-6 col-md-3">
+                <div class="kpi">
+                  <div class="kpi-value">−28%</div>
+                  <div class="kpi-label">Chemical Use</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="kpi">
+                  <div class="kpi-value">+35%</div>
+                  <div class="kpi-label">Faster Turnaround</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="kpi">
+                  <div class="kpi-value">2,000+</div>
+                  <div class="kpi-label">Acres Treated</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="kpi">
+                  <div class="kpi-value">4.2×</div>
+                  <div class="kpi-label">ROI</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- quote -->
+            <figure class="case-quote d-flex gap-3 align-items-start">
+              <div class="avatar" aria-hidden="true">FM</div>
+              <blockquote class="mb-0">
+                “ESN cut our spraying time in half and improved uniformity. The team handled training and compliance end-to-end.”
+                <figcaption class="text-muted small mt-1">Ops Manager, FarmCo</figcaption>
+              </blockquote>
+            </figure>
+
+            <!-- CTA -->
+            <div class="mt-auto">
+              <a class="btn btn-brand" href="/case-studies/index.html" aria-label="Read the full case study">Read the full case study</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- PARTNERS -->
+    <section class="section">
+      <div class="container text-center">
+        <h3 class="mb-4">Trusted by Partners</h3>
+        <div class="row row-cols-2 row-cols-md-6 g-4 align-items-center">
+          <div class="col"><img src="/assets/img/partners/p1.svg" class="img-fluid" alt="Partner 1" loading="lazy"></div>
+          <div class="col"><img src="/assets/img/partners/p2.svg" class="img-fluid" alt="Partner 2" loading="lazy"></div>
+          <div class="col"><img src="/assets/img/partners/p3.svg" class="img-fluid" alt="Partner 3" loading="lazy"></div>
+          <div class="col"><img src="/assets/img/partners/p4.svg" class="img-fluid" alt="Partner 4" loading="lazy"></div>
+          <div class="col"><img src="/assets/img/partners/p5.svg" class="img-fluid" alt="Partner 5" loading="lazy"></div>
+          <div class="col"><img src="/assets/img/partners/p6.svg" class="img-fluid" alt="Partner 6" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center">
+        <span class="fw-semibold">Ready to see ESN in action?</span>
+        <a class="btn btn-brand btn-sm" href="/contact.html">Schedule a Demo</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/include-header.js"></script>
+  <script src="/assets/js/include-footer.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
